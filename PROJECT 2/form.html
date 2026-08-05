@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+     <!-- Navigation -->
+    <header>
+        <nav>
+            <h2>PROJECT ALLOCATOR</h2>
+
+            <ul>
+                <li><a href="botton.html">Home</a></li>
+                
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <a href="reel.html" class="btn">Login</a>
+        </nav>
+    </header>
+```
+<div class="form-container">
+    <h2>Project Topic Selection</h2>
+
+    <form action="#" method="post">
+
+        <!-- Name -->
+        <div class="form-group">
+            <label for="name">Full Name</label>
+            <input 
+                type="text" 
+                id="name" 
+                name="name" 
+                placeholder="Enter your full name"
+                required
+            >
+        </div>
+
+        <!-- Level -->
+        <div class="form-group">
+            <label for="level">Select Level</label>
+            <select id="level" name="level" required>
+                <option value="">-- Select Level --</option>
+                <option value="200">ND2</option>
+                <option value="200">HND2</option>
+                <option value="400">400 Level</option>
+            </select>
+        </div>
+
+        <!-- Department -->
+        <div class="form-group">
+            <label for="department">Select Department</label>
+            <select id="department" name="department" required>
+                <option value="">-- Select Department --</option>
+                <option value="computer-science">Computer Science</option>
+                <option value="information-technology">Information Technology</option>
+                <option value="software-engineering">Software Engineering</option>
+                <option value="cyber-security">Cyber Security</option>
+                <option value="information-systems">Information Systems</option>
+            </select>
+        </div>
+
+        <!-- Project Topic -->
+        <div class="form-group">
+            <label for="topic">Select Project Topic</label>
+            <select id="topic" name="topic" required>
+                <option value="">-- Select Project Topic --</option>
+                <option value="online-voting">Online Voting System</option>
+                <option value="school-management">School Management System</option>
+                <option value="hospital-management">Hospital Management System</option>
+                <option value="e-commerce">E-Commerce Website</option>
+                <option value="library-management">Library Management System</option>
+                <option value="student-result">Student Result Management System</option>
+                <option value="attendance-system">Student Attendance System</option>
+            </select>
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit" class="submit-btn" >
+         <a href="submit.html" >Submit</a>
+        </button>
+
+    </form>
+</div>
+```
+</body>
+</html>

@@ -1,0 +1,115 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f7fa;
+}
+/* Navigation */
+
+header{
+    background:#0b4f8a;
+    padding:20px 8%;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav h2{
+    color:white;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#ffd54f;
+}
+
+.btn{
+    text-decoration:none;
+    color:white;
+    background:#ff9800;
+    padding:10px 20px;
+    border-radius:5px;
+}
+
+.btn:hover{
+    background:#e68900;
+}
+
+.form-container {
+background-color: white;
+width: 100%;
+max-width: 500px;
+padding: 30px;
+border-radius: 10px;
+box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+
+}
+
+.form-container h2 {
+text-align: center;
+margin-bottom: 25px;
+color: #333;
+}
+
+.form-group {
+margin-bottom: 20px;
+}
+
+.form-group label {
+display: block;
+margin-bottom: 8px;
+font-weight: bold;
+color: #444;
+}
+
+.form-group input,
+.form-group select {
+width: 100%;
+padding: 12px;
+border: 1px solid #ccc;
+border-radius: 5px;
+font-size: 16px;
+outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+border-color: #007bff;
+}
+
+.submit-btn {
+width: 100%;
+padding: 12px;
+background-color: #007bff;
+color: white;
+border: none;
+border-radius: 5px;
+font-size: 16px;
+cursor: pointer;
+}
+
+.submit-btn:hover {
+background-color: #0056b3;
+}
+.submit-btn a{
+  text-decoration: none;
+  color: white;
+}
